@@ -14,6 +14,8 @@
 
 LinkMass is the hard link manager Windows never built in. Create links, hunt duplicates, scan folder trees, and break links safely — all from a polished, theme-able GUI. No command line required. Works entirely locally with no network access.
 
+[![Watch on YouTube](https://img.youtube.com/vi/_gQzN1tD9YM/hqdefault.jpg)](https://www.youtube.com/watch?v=_gQzN1tD9YM)
+
 ## Features
 
 Loaded with custom-built functionality. Too much to put on a page — here are the main ones.
